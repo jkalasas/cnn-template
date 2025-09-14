@@ -15,6 +15,11 @@ For people that will use a GPU use the `requirements.txt`.
 pip install -r requirements.txt
 ```
 
-## Templates:
-
+## Templates
 - **[MobileNetV3 Small](./mobilenetv3-small-cpu.py)**
+
+## Infer
+There is an included example inference script for the **MobileNetV3 Small** model. You can use it by:
+```
+python infer-mobilenetv3-small.py [image_path]
+```
